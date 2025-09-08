@@ -13,5 +13,6 @@ public class CodeDemogit_8_9 {
     public static void main(String[] args) {
         System.out.println("Hello Tra My!");
         System.out.println(" Day THLTHDT");
+        System.out.println("Test");
     }
 }
